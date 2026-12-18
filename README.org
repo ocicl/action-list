@@ -4,6 +4,6 @@ An implementation of the action list data structure
 
 |---------+-------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/action-list.git |
-| commit  | f4c9909                                         |
+| commit  | 24e6403                                         |
 | systems | action-list                                     |
 |---------+-------------------------------------------------| 
